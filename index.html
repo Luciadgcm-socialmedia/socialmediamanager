@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asesorías 1:1 Lucía</title>
+<meta name="claude:search" content="Página de venta de asesorías 1:1 de marketing y redes sociales para marcas. Explica cómo funciona el proceso en dos encuentros, qué se lleva la persona y quién da la asesoría, con un test interactivo de seis preguntas, pestañas con los servicios de marca y botones para reservar un diagnóstico gratis. Estética bordó, crema y rosa con fotos de la asesora y tipografía serif. También: landing page, página de ventas, sales page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Lato:wght@400;700&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bordo:#6e4448;--bordo2:#5a3639;
+--bg:light-dark(#fbf5f1,#2a1a1c);
+--ink:light-dark(#3b2426,#f6ebe6);
+--soft:light-dark(#6b4f51,#d9c3bf);
+--rose:#ffe0dd;--accent:#d4898e;
+--card:light-dark(#ffffff,#382326);
+--line:light-dark(#ead9d3,#4d3134)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Lato,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Libre Baskerville",Georgia,serif;font-weight:700;line-height:1.08;margin:0}
+h1{font-size:clamp(34px,5.4vw,54px)}
+h2{font-size:clamp(28px,3.8vw,42px)}
+h3{font-size:20px;line-height:1.25}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(44px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin-inline:auto}
+.script{font-family:"Mrs Saint Delafield",cursive;font-weight:400;color:var(--rose);font-size:clamp(46px,6vw,70px);line-height:1}
+.tag{display:inline-block;font-size:14px;font-weight:700;color:var(--rose);opacity:.9}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:14px 26px;border-radius:999px;background:var(--rose);color:var(--bordo2);font-weight:700;text-decoration:none;font-size:17px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible,.ghost:focus-visible,nav a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.ghost{color:var(--rose);font-weight:700;text-decoration:underline;text-underline-offset:4px;padding:14px 6px;display:inline-flex;min-height:44px;align-items:center}
+@media(prefers-reduced-motion:reduce){.btn{transition:none}}
+
+/* top */
+nav{position:sticky;top:0;z-index:5;background:var(--bordo);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(5vw,16px)}
+nav b{font-family:"Libre Baskerville",Georgia,serif;font-size:17px;font-weight:400}
+nav a{font-size:15px;font-weight:700;color:var(--bordo2);background:var(--rose);border-radius:999px;padding:10px 18px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;white-space:nowrap}
+
+/* hero */
+.hero{background:var(--bordo);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:32px;align-items:center}
+.hero h1{margin:14px 0 18px}
+.hero .lead{font-size:clamp(17px,1.6vw,20px);color:#f4e2df;max-width:34em}
+.hero .acts{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;margin-top:28px}
+.hero small{display:block;margin-top:14px;color:#e8cdc9;font-size:15px}
+.art{position:relative;justify-self:center;width:100%;max-width:440px;padding:0 0 28px 28px}
+.hero-photo{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:220px 220px 22px 22px;box-shadow:-14px 14px 0 var(--accent)}
+.plan{position:absolute;left:0;bottom:0;background:var(--bg);color:var(--ink);border-radius:18px;padding:18px 20px;box-shadow:0 18px 40px rgba(40,15,18,.35);width:min(260px,78%)}
+.plan h3{font-size:16px;margin-bottom:8px}
+.plan li{font-size:14px;line-height:1.4;padding:4px 0;list-style:none;display:flex;gap:8px}
+.plan ul{margin:0;padding:0}
+.plan li::before{content:"✓";color:var(--accent);font-weight:700}
+@media(max-width:780px){
+.hero .wrap{grid-template-columns:minmax(0,1fr)}
+.art{max-width:380px}
+}
+
+/* for who */
+.who .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.who h2 span{color:var(--accent)}
+.who ul{margin:0;padding:0;list-style:none;display:grid;gap:14px}
+.who li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;display:flex;gap:14px;align-items:flex-start}
+.who li i{flex:none;width:28px;height:28px;border-radius:50%;background:var(--rose);color:var(--bordo);font-style:normal;font-weight:700;display:grid;place-items:center;font-size:15px}
+@media(max-width:780px){.who .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* steps */
+.steps{background:var(--rose);color:#3b2426}
+.steps .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 24px;margin-bottom:32px}
+.steps .head p{color:#6b4f51;max-width:28em}
+.track{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;position:relative}
+.step{background:#fbf5f1;border-radius:20px;padding:clamp(22px,3vw,34px)}
+.step .n{font-family:"Libre Baskerville",Georgia,serif;font-size:56px;line-height:1;color:var(--accent)}
+.step h3{font-size:clamp(22px,2.4vw,28px);margin:10px 0 12px}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.pill{font-size:14px;font-weight:700;border-radius:999px;padding:4px 12px;background:var(--rose);color:var(--bordo)}
+.pill.free{background:var(--bordo);color:#fff}
+.step p{color:#5b4042}
+@media(max-width:700px){.track{grid-template-columns:minmax(0,1fr)}}
+
+/* takeaways */
+.take .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.take ol{margin:0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.take li{display:flex;gap:16px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line);font-family:"Libre Baskerville",Georgia,serif;font-size:clamp(19px,2vw,23px);line-height:1.3}
+.take li::before{content:"✓";font-family:Lato,sans-serif;color:var(--accent);font-weight:700;font-size:20px}
+.take p.sub{color:var(--soft);margin-top:14px;max-width:30em}
+@media(max-width:780px){.take .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* about */
+.about{background:var(--card);border-block:1px solid var(--line)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.pics{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:start}
+.pics figure{margin:0}
+.pics figure:nth-child(2){margin-top:36px}
+.pics img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:18px}
+.pics figcaption{font-size:14px;line-height:1.35;color:var(--soft);margin-top:8px}
+.about h2{margin:6px 0 14px}
+.about .role{color:var(--accent);font-weight:700}
+.about p+p{margin-top:12px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
+.facts div{border-left:2px solid var(--accent);padding-left:14px}
+.facts b{display:block;font-family:"Libre Baskerville",Georgia,serif;font-size:clamp(22px,2.6vw,30px);line-height:1.1;color:var(--ink)}
+.facts span{font-size:15px;color:var(--soft)}
+@media(max-width:780px){.about .wrap{grid-template-columns:minmax(0,1fr)}.pics{max-width:460px}}
+@media(max-width:520px){.facts{grid-template-columns:minmax(0,1fr)}}
+
+/* close */
+.close{background:var(--bordo);color:#fff;text-align:center;position:relative;overflow:hidden}
+.close h2{max-width:16em;margin:8px auto 14px}
+.close p{color:#f4e2df;max-width:32em;margin:0 auto 28px}
+.close .script{display:block}
+
+/* quiz */
+.quiz{background:var(--bg)}
+.quiz .box{max-width:780px;margin-inline:auto;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,4vw,44px)}
+.quiz .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.quiz .count{font-size:15px;color:var(--soft);font-weight:700}
+.bar{height:8px;border-radius:99px;background:var(--line);margin:16px 0 26px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:99px;transition:width .3s}
+.q{font-family:"Libre Baskerville",Georgia,serif;font-size:clamp(21px,2.6vw,28px);line-height:1.25;margin:0 0 22px;min-height:2.5em}
+.opts{display:flex;gap:12px;flex-wrap:wrap}
+.opt{font:700 17px Lato,sans-serif;min-height:52px;min-width:120px;padding:12px 24px;border-radius:999px;border:2px solid var(--bordo);background:transparent;color:var(--ink);cursor:pointer}
+:root[data-theme=dark] .opt{border-color:var(--rose)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .opt{border-color:var(--rose)}}
+.opt:hover{background:var(--rose);color:var(--bordo2)}
+.opt:focus-visible,.tab:focus-visible,.link:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.link{background:none;border:0;color:var(--soft);font:700 15px Lato,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer;min-height:44px;padding:0 4px}
+.res h3{font-size:clamp(22px,2.6vw,28px);margin-bottom:12px}
+.res p{color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px}
+.chips span{background:var(--rose);color:var(--bordo2);border-radius:999px;padding:6px 14px;font-weight:700;font-size:15px}
+.res .acts{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+.res .btn{background:var(--bordo);color:#fff}
+.quiz .note{font-size:14px;color:var(--soft);margin-top:18px}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+
+/* services */
+.serv .head{max-width:640px;margin-bottom:30px}
+.serv .head p{color:var(--soft);margin-top:12px}
+.svc{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:20px;align-items:stretch}
+.tabs{display:grid;gap:10px;align-content:start}
+.tab{display:flex;align-items:center;gap:14px;text-align:left;font:700 18px "Libre Baskerville",Georgia,serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;min-height:56px;cursor:pointer}
+.tab small{font:700 14px Lato,sans-serif;color:var(--accent)}
+.tab[aria-selected=true]{background:var(--bordo);color:#fff;border-color:var(--bordo)}
+.tab[aria-selected=true] small{color:var(--rose)}
+.panel{background:var(--bordo);color:#fff;border-radius:22px;padding:clamp(22px,3.5vw,40px);display:flex;flex-direction:column}
+.panel h3{font-size:clamp(24px,3vw,34px);margin-bottom:6px}
+.panel .for{color:#f4e2df;margin-bottom:18px}
+.panel ul{margin:0 0 24px;padding:0;list-style:none;display:grid;gap:10px}
+.panel li{display:flex;gap:10px;border-bottom:1px solid rgba(255,224,221,.25);padding-bottom:10px}
+.panel li::before{content:"✓";color:var(--rose);font-weight:700}
+.panel .btn{align-self:flex-start;margin-top:auto}
+.weeks{margin-top:44px}
+.weeks h3{font-size:clamp(22px,2.6vw,28px);margin-bottom:18px}
+.wk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:w}
+.wk div{border-top:4px solid var(--accent);padding-top:12px}
+.wk b{display:block;font-family:"Libre Baskerville",Georgia,serif;font-size:18px;margin-bottom:4px}
+.wk span{color:var(--soft);font-size:16px}
+@media(max-width:780px){.svc{grid-template-columns:minmax(0,1fr)}.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.tab{font-size:16px;padding:12px 14px}.wk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.tab small{display:none}}
+footer{background:var(--bordo2);color:#e8cdc9;font-size:15px;padding:22px max(5vw,16px);display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between}
+footer a{color:#fff}
+</style>
+</head>
+<body>
+
+<nav>
+  <b>Lucía Di Giacomo</b>
+  <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0ycngsSRvk1N3OZLwR0h0rBVFGyPH74nufVzQuvJizbnKvL8eH0ubF_edbPPZPY0_lJj4uPScZ" target="_blank" rel="noopener">Reservar diagnóstico</a>
+</nav>
+
+<header class="hero band">
+  <div class="wrap">
+    <div>
+      <span class="tag">Asesorías para marcas</span>
+      <h1>¿Tu marca no despega y no sabés por qué?</h1>
+      <p class="lead">En una asesoría 1:1 te muestro qué está frenando tu marca, dónde conviene profundizar y te llevás un plan con pasos concretos para aplicar desde el día siguiente.</p>
+      <div class="acts">
+        <a class="btn" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0ycngsSRvk1N3OZLwR0h0rBVFGyPH74nufVzQuvJizbnKvL8eH0ubF_edbPPZPY0_lJj4uPScZ" target="_blank" rel="noopener">Reservá tu diagnóstico gratis</a>
+        <a class="ghost" href="#test">Hacé el test de 1 minuto</a>
+      </div>
+      <small>El primer paso es una llamada de 20 minutos, sin costo.</small>
+    </div>
+    <div class="art">
+      <img class="hero-photo" src="img/lucia-puerto-madero.jpg" width="900" height="1125" alt="Lucía Di Giacomo con un tapado bordó en Puerto Madero, junto al río">
+      <div class="plan" aria-hidden="true">
+        <h3>Tu grilla de acción</h3>
+        <ul>
+          <li>Qué frena tu marca hoy</li>
+          <li>Dónde poner el foco primero</li>
+          <li>Pasos concretos, en orden</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="who band">
+  <div class="wrap">
+    <div>
+      <h2>Es para vos si sentís que <span>publicás, pero no avanzás</span></h2>
+    </div>
+    <ul>
+      <li><i>1</i><p>Tenés una marca o un emprendimiento con redes activas, pero no crece ni te trae clientes.</p></li>
+      <li><i>2</i><p>Sabés que algo no está funcionando y no sabés por dónde empezar a cambiarlo.</p></li>
+      <li><i>3</i><p>Trabajás en marketing digital o como community manager y querés una mirada experta sobre tu estrategia.</p></li>
+      <li><i>4</i><p>Preferís un plan claro y a tu medida antes que seguir probando cosas sueltas.</p></li>
+    </ul>
+  </div>
+</section>
+
+
+<section class="quiz band" id="test">
+  <div class="box" id="quiz">
+    <div class="top">
+      <h2 style="font-size:clamp(24px,3vw,32px)">¿Qué está frenando tu marca?</h2>
+      <span class="count" id="qcount"></span>
+    </div>
+    <div class="bar"><i id="qbar" style="width:0%"></i></div>
+    <div id="qbody"></div>
+    <p class="note">Es una guía rápida de un minuto, no reemplaza el diagnóstico.</p>
+  </div>
+</section>
+
+<section class="steps band" id="como">
+  <div class="wrap">
+    <div class="head">
+      <h2>Dos encuentros, un plan claro</h2>
+      <p>Primero entendemos qué le pasa a tu marca. Después armamos el camino para potenciarla.</p>
+    </div>
+    <div class="track">
+      <article class="step">
+        <div class="n">1</div>
+        <h3>Diagnóstico</h3>
+        <div class="pills"><span class="pill">20 min</span><span class="pill free">Gratis</span></div>
+        <p>Antes de vernos analizo tu marca. En 20 minutos detectamos qué la está frenando.</p>
+      </article>
+      <article class="step">
+        <div class="n">2</div>
+        <h3>Asesoría personalizada</h3>
+        <div class="pills"><span class="pill">60 min</span></div>
+        <p>Pasos concretos para tu marca y una grilla de acción para aplicarlos.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="take band">
+  <div class="wrap">
+    <div>
+      <span class="script" style="color:var(--accent)">lo que te llevás</span>
+      <h2>Salís de la asesoría sabiendo qué hacer y en qué orden</h2>
+      <p class="sub">Nada de consejos genéricos: todo lo que vemos parte de tu marca, tu público y tus redes.</p>
+    </div>
+    <ol>
+      <li>Los errores que frenan tu marca</li>
+      <li>Dónde conviene profundizar</li>
+      <li>Un plan con pasos concretos</li>
+      <li>Tu grilla de acción</li>
+    </ol>
+  </div>
+</section>
+
+
+<section class="serv band" id="servicios">
+  <div class="wrap">
+    <div class="head">
+      <h2>¿Buscás que me ocupe de tu marca?</h2>
+      <p>Además de las asesorías, trabajo con marcas en estrategia y creatividad para que se destaquen. Elegí un área para ver qué incluye.</p>
+    </div>
+    <div class="svc">
+      <div class="tabs" role="tablist" aria-label="Servicios" id="tabs"></div>
+      <div class="panel" role="tabpanel" id="panel" aria-live="polite"></div>
+    </div>
+    <div class="weeks">
+      <h3>Un proceso en cuatro semanas</h3>
+      <div class="wk">
+        <div><b>Semana 1</b><span>Reunión de inicio y análisis de tu marca.</span></div>
+        <div><b>Semana 2</b><span>Estrategia y planificación de los primeros contenidos.</span></div>
+        <div><b>Semana 3</b><span>Primera jornada de grabación.</span></div>
+        <div><b>Semana 4</b><span>Lanzamiento de la primera campaña y reunión de seguimiento.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about band">
+  <div class="wrap">
+    <div class="pics">
+      <figure><img src="img/lucia-marketing-wine.jpg" width="720" height="900" alt="Lucía en el evento Marketing &amp; Wine, frente al cartel de neón" loading="lazy"><figcaption>En Marketing &amp; Wine</figcaption></figure>
+      <figure><img src="img/lucia-paramount.jpg" width="720" height="900" alt="Lucía frente al logo de Paramount" loading="lazy"><figcaption>En Paramount, donde fui redactora de espectáculos</figcaption></figure>
+    </div>
+    <div>
+      <span class="role">Quién te asesora</span>
+      <h2>Soy Lucía Di Giacomo</h2>
+      <p>Social media manager y productora de marcas y medios. Trabajo en estrategia, contenido y comunicación digital, y desarrollo estrategias de marketing para marcas personales.</p>
+      <p>Coordiné la producción de streams y la gestión de comunidades de Telefe para Gran Hermano y Masterchef Celebrity. También fui redactora de noticias de espectáculos de Paramount, docente del curso de Growth Marketing en Coderhouse, y armé la identidad y el contenido de marcas del rubro inmobiliario.</p>
+      <div class="facts">
+        <div><b>+500.000</b><span>espectadores en vivo en streams que coordiné</span></div>
+        <div><b>Docente</b><span>de Growth Marketing en Coderhouse</span></div>
+        <div><b>Marcas</b><span>inmobiliarias, personales y de medios</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="close band">
+  <span class="script">hablemos de marketing</span>
+  <h2>Reservá tu diagnóstico gratis</h2>
+  <p>Elegí el día y la hora que te queden cómodos. En 20 minutos vemos qué está frenando tu marca, sin vueltas.</p>
+  <a class="btn" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0ycngsSRvk1N3OZLwR0h0rBVFGyPH74nufVzQuvJizbnKvL8eH0ubF_edbPPZPY0_lJj4uPScZ" target="_blank" rel="noopener">Elegir día y hora</a>
+</section>
+
+<footer>
+  <span>Lucía Di Giacomo · Social Media Manager</span>
+  <a href="https://www.instagram.com/luciaenoff/" target="_blank" rel="noopener">@luciaenoff en Instagram</a>
+</footer>
+
+
+<script>
+{
+const AG="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0ycngsSRvk1N3OZLwR0h0rBVFGyPH74nufVzQuvJizbnKvL8eH0ubF_edbPPZPY0_lJj4uPScZ";
+const H=window.claude&&window.claude.hot;
+/* quiz */
+const Q=[
+ ["¿Tenés claro a quién le habla tu marca?","Público"],
+ ["¿Tu bio dice qué ofrecés y cómo contactarte?","Perfil y bio"],
+ ["¿Publicás con una frecuencia que podés sostener?","Constancia"],
+ ["¿Tu contenido tiene una estética que se reconoce?","Identidad visual"],
+ ["¿Mirás tus estadísticas para decidir qué publicar?","Métricas"],
+ ["¿Tus posteos invitan a dar un paso, como escribirte o comprar?","Llamados a la acción"]
+];
+let st={a:[]};
+const body=document.getElementById("qbody"),bar=document.getElementById("qbar"),cnt=document.getElementById("qcount");
+function drawQ(){
+  const i=st.a.length;
+  bar.style.width=(i/Q.length*100)+"%";
+  if(i<Q.length){
+    cnt.textContent="Pregunta "+(i+1)+" de "+Q.length;
+    body.innerHTML='<p class="q">'+Q[i][0]+'</p><div class="opts"><button class="opt" data-v="1">Sí</button><button class="opt" data-v="0">No</button></div>'+(i?'<button class="link" data-back>Volver</button>':'');
+    return;
+  }
+  cnt.textContent="Tu resultado";
+  const miss=Q.filter((q,k)=>!st.a[k]).map(q=>q[1]);
+  const h=miss.length===0?"Tu base está bien armada":miss.length===1?"Hay 1 punto para trabajar":"Hay "+miss.length+" puntos para trabajar";
+  const p=miss.length===0?"Ahora toca ver dónde profundizar para que tu marca crezca. Lo vemos en el diagnóstico gratis.":"En el diagnóstico gratis de 20 minutos vemos cuál conviene encarar primero y cómo.";
+  body.innerHTML='<div class="res"><h3>'+h+'</h3><p>'+p+'</p>'+(miss.length?'<div class="chips">'+miss.map(m=>'<span>'+m+'</span>').join("")+'</div>':'<div class="chips"></div>')+'<div class="acts"><a class="btn" href="'+AG+'" target="_blank" rel="noopener">Reservar diagnóstico gratis</a><button class="link" data-again>Hacer el test de nuevo</button></div></div>';
+}
+body.addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.v!=null){st.a.push(b.dataset.v==="1");}
+  else if(b.hasAttribute("data-back")){st.a.pop();}
+  else if(b.hasAttribute("data-again")){st.a=[];}
+  else return;
+  drawQ();
+  const f=body.querySelector("button");if(f&&b.dataset.v!=null)f.focus({preventScroll:true});
+});
+/* services */
+const S=[
+ ["Branding Design","Para que tu marca se vea profesional y coherente en todos lados.",["Identidad visual","Manual de marca","Packaging y cartelería"]],
+ ["Brand Experience","Para que la gente viva tu marca, en persona y online.",["Producción y cobertura de eventos","Prensa","Experiencias de marca, activaciones y acciones comerciales","Eventos digitales","Streaming y podcasts"]],
+ ["Social Media","Para que tus redes tengan rumbo y contenido que conecte.",["Análisis de marca y audiencia","Estrategia y creatividad digital","Diseño y planificación de contenidos","Influencer marketing","Email marketing"]],
+ ["Performance y Paid Media","Para que tu inversión en anuncios se convierta en resultados.",["Big Data & Revenue Growth","Diseño de piezas publicitarias digitales y gráficas multiplataforma","SEO & SEM","Meta Ads","Google Ads","TikTok Ads"]]
+];
+const tabs=document.getElementById("tabs"),panel=document.getElementById("panel");
+st.s=0;
+function drawS(){
+  tabs.innerHTML=S.map((x,i)=>'<button class="tab" role="tab" id="t'+i+'" aria-controls="panel" aria-selected="'+(i===st.s)+'" tabindex="'+(i===st.s?0:-1)+'"><small>0'+(i+1)+'</small>'+x[0]+'</button>').join("");
+  const x=S[st.s];
+  panel.setAttribute("aria-labelledby","t"+st.s);
+  panel.innerHTML='<h3>'+x[0]+'</h3><p class="for">'+x[1]+'</p><ul>'+x[2].map(i=>'<li>'+i+'</li>').join("")+'</ul><a class="btn" href="'+AG+'" target="_blank" rel="noopener">Contame tu proyecto</a>';
+}
+tabs.addEventListener("click",e=>{const b=e.target.closest(".tab");if(!b)return;st.s=+b.id.slice(1);drawS();snap();document.getElementById("t"+st.s).focus();});
+tabs.addEventListener("keydown",e=>{
+  const d={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(!d)return;e.preventDefault();
+  st.s=(st.s+d+S.length)%S.length;drawS();snap();document.getElementById("t"+st.s).focus();
+});
+function snap(){H&&H.snapshot&&H.snapshot(()=>({a:st.a.slice(),s:st.s}));}
+body.addEventListener("click",snap);
+function start(d){if(d&&Array.isArray(d.a))st.a=d.a.slice(0,Q.length);if(d&&Number.isInteger(d.s)&&d.s>=0&&d.s<S.length)st.s=d.s;drawQ();drawS();snap();}
+if(H&&H.ready)H.ready(start);else start((H&&H.data)||{});
+}
+</script>
+</body>
+</html>
